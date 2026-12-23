@@ -1,0 +1,22 @@
+# Settings of the PLMW atlas. Read by tools/build_atlas.py.
+id: plmw
+short: "PLMW"
+name: "Programming Languages Mentoring Workshop"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLMW_atlas
+site: https://atlas-science.github.io/PLMW_atlas/
+intro: >-
+  Every circle is a person who took part in PLMW, the Programming Languages Mentoring Workshop:
+  a workshop where students learn how to become researchers in programming languages.
+  It meets with PLDI every year since 2016. Other meetings of the same name, with committees of their own, are held with POPL, ICFP and SPLASH.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programmes come from the pages of the workshop (their addresses are in data/sources/editions.tsv).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the meetings held with POPL, ICFP and SPLASH.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

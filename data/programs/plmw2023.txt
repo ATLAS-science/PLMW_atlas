@@ -1,0 +1,17 @@
+# PLMW 2023, held with PLDI 2023
+# source: https://pldi23.sigplan.org/home/PLMW-PLDI-2023 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Bor-Yuh Evan Chang {Bor-Yuh Evan Chang Dblpgixgacj} [organizer]; Anitha Gollamudi {Anitha Gollamudi Dblpbihxjhgb} [organizer]; Marco Guarnieri {Marco Guarnieri Dblpbbixgeej} [organizer]; Limin Jia {Limin Jia Dblpijxbgbyb} [organizer]
+@session Programme | 
+@talk How to conduct impactful research? | Emery D. Berger {Emery D. Berger Dblpjixeeih}
+@panel Career paths | Chris Casinghino {Chris Casinghino Dblpjbxhhjb}; David Grove {David Grove Dblpgfxcieg}; Talia Ringer {Talia Ringer Dblpbihxijgi}; Lucas Bang {Lucas Bang Dblpbdaxbhae}; Devin Coughlin {Devin Coughlin Dblpbjxhcej}
+@talk From Bug Detection to Mitigation and Elimination: The Role of Tools and Language Design in Memory Safety | Devin Coughlin {Devin Coughlin Dblpbjxhcej}
+@talk PL Meets ML - A Probabilistic Perspective | Steven Holtzen {Steven Holtzen Dblpbjaxifac}
+@talk How to conduct cross-cutting research? | Alvin Cheung {Alvin Cheung Dblpbgxejbf}
+@talk Big Ideas in Program Synthesis | Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}
+@talk Compiler Verification: A Look Back, A Look Forward | Amal Ahmed {Amal Ahmed Dblpaxamalahmed}
+@talk Research area overview talk IV - Security | Danfeng Zhang {Danfeng Zhang Dblpcdxdhbj}
+@talk How to Design Talks | Ranjit Jhala {Ranjit Jhala Dblpehxecee}
+@panel How to excel in graduate school | Fraser Brown {Fraser Brown Dblpbhhxifja}; Ankush Desai {Ankush Desai Dblpbjxjigc}; Jeffrey S. Foster {Jeffrey S. Foster Dblpbixcafa}; Milijana Surbatovich {Milijana Surbatovich Dblpbjixdddc}

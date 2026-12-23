@@ -1,0 +1,17 @@
+# PLMW 2025, held with PLDI 2025
+# source: https://pldi25.sigplan.org/home/PLMW-pldi-2025 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Umang Mathur {Umang Mathur Dblpbdhxhidf} [organizer]; Jingbo Wang [organizer]; Đorđe Žikelić {Đorđe Žikelić Dblpbfaxijgi} [organizer]
+@session Programme | 
+@talk Research on Different Time Horizons (and an Example with Machine-Checked Proofs) | Adam Chlipala {Adam Chlipala Dblpfcxhjg}
+@talk Graduate School Revisited: An Assistant Professor's Perspective | Qirun Zhang {Qirun Zhang Dblpbixifcd}
+@talk From Formal Verification to Correctly Rounded Math Libraries | Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}
+@talk Regularizing the Irregular | Milind Kulkarni {Milind Kulkarni Dblpehxbaad}
+@talk Language Design Where Paradigms Meet | Yizhou Zhang {Yizhou Zhang Dblpbcaxcheayb}
+@talk Standardizing JavaScript: Call for PL researchers | Mikhail Barash {Mikhail Barash Dblpggxbbaae}; Yulia Startsev {Yulia Startsev Dblpdfjxcdjd}
+@talk Usable PL: Human-Computer Interaction for PL Research | Sarah E. Chasins {Sarah E. Chasins Dblphgxbadcc}
+@talk Nomads and Anvil makers | Rachit Nigam {Rachit Nigam Dblpcaaxfdgc}
+@panel PL and beyond | Işıl Dillig {Işıl Dillig Dblpifxdgii}; Andrew C. Myers {Andrew C. Myers Dblpmxandrewcmyers}; Ilya Sergey {Ilya Sergey Dblphhxjhha}; Rachit Nigam {Rachit Nigam Dblpcaaxfdgc}; Pavel Panchekha {Pavel Panchekha Dblpbdcxbhji}; David Tarditi {David Tarditi Dblpjbxgdgf}
+@talk Programming Languages for Distributed and Concurrent Systems: an Area Overview | Mae Milano {Mae Milano Dblpdcbxageh}

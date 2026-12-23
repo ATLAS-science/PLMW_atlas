@@ -1,0 +1,14 @@
+# PLMW 2017, held with PLDI 2017
+# source: https://pldi17.sigplan.org/track/PLMW-PLDI-2017 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Michael Carbin {Michael Carbin Dblpahxdbbj} [organizer]; Stephen Chong {Stephen Chong Dblpbdxchje} [organizer]; Isil Dillig {Işıl Dillig Dblpifxdgii} [organizer]; Ben Wiedermann {Ben Wiedermann Dblpeexbabj} [organizer]
+@session Programme | 
+@talk Hot, Classic, and Unrecognized Problems in Programming Languages | Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+@talk What is research and how to do it? Thinking globally and acting locally. | Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+@talk Program synthesis | Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+@talk Preventing Information Flow by Construction | Jean Yang {Jean Yang Dblpcjxbjjayb}
+@talk Giving good talks | Ben Wiedermann {Ben Wiedermann Dblpeexbabj}
+@talk Formal methods research: The what, the why and the how | Roopsha Samanta {Roopsha Samanta Dblphixheef}
+@panel Career paths in Computer Science | Stephen N. Freund {Stephen N. Freund Dblpjdxcagf}; Martin Huschenbett {Martin Huschenbett Dblpgdxjgih}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; Roopsha Samanta {Roopsha Samanta Dblphixheef}

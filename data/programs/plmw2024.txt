@@ -1,0 +1,16 @@
+# PLMW 2024, held with PLDI 2024
+# source: https://pldi24.sigplan.org/track/PLMW-PLDI-2024 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Anitha Gollamudi {Anitha Gollamudi Dblpbihxjhgb} [organizer]; Umang Mathur {Umang Mathur Dblpbdhxhidf} [organizer]; Alexa VanHattum {Alexa VanHattum Dblpcghxchcc} [organizer]; Marco Vassena {Marco Vassena Dblpbifxgchc} [organizer]
+@session Programme | 
+@talk Thoughts on the interplay between corporate, government, and university R&D | Byron Cook {Byron Cook Dblpdgxbbd}
+@talk Letting users do the undecidable: lessons from program synthesis | Hila Peleg {Hila Peleg Dblpbdaxjjde}
+@talk A Tale of Shared Memory Concurrency in Programming Languages | Soham Chakraborty {Soham Chakraborty Dblpijxgcec}
+@talk How to read a PL-security paper | Aslan Askarov {Aslan Askarov Dblpcexcbjh}
+@panel PL and Beyond | Jens Palsberg {Jens Palsberg Dblppxjpalsberg}; Saman Amarasinghe {Saman Amarasinghe Dblpebaxbefa}; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}; Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}; Nate Foster {Nate Foster Dblpbfxdcfd}; Umang Mathur {Umang Mathur Dblpbdhxhidf}
+@talk DrFix: Automated Data Race Fixing using Program Analysis and Generative AI | Farnaz Behrang {Farnaz Behrang Dblpbdbxeiec}
+@talk A Tour of Program Optimization | Max Willsey {Max Willsey Dblpbjexcieg}
+@talk Uncertainty and my scientific journey | Aws Albarghouthi {Aws Albarghouthi Dblpjaxicjf}
+@panel Career Paths in PL | Alexa VanHattum {Alexa VanHattum Dblpcghxchcc}; Işıl Dillig {Işıl Dillig Dblpifxdgii}; Conrad Watt {Conrad Watt Dblpbgfxciab}; Gilles Barthe {Gilles Barthe Dblpbxgbarthe}; David Pichardie {David Pichardie Dblpdhxghci}; Manu Sridharan {Manu Sridharan Dblpidxcffj}; Anitha Gollamudi {Anitha Gollamudi Dblpbihxjhgb}

@@ -1,0 +1,14 @@
+# PLMW 2018, held with PLDI 2018
+# source: https://pldi18.sigplan.org/track/PLMW-PLDI-2018 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Michael Carbin {Michael Carbin Dblpahxdbbj} [organizer]; Milind Kulkarni {Milind Kulkarni Dblpehxbaad} [organizer]; Michelle Mills Strout {Michelle Mills Strout Dblpagxcj} [organizer]
+@session Programme | 
+@talk What Programming Language Researchers Do and How to Become One | Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+@talk Intermittent Computing Systems | Brandon Lucia {Brandon Lucia Dblpbixgiab}
+@talk Crossing the Divide: Becoming a (Programming Languages) Researcher | Alex Aiken {Alex Aiken Dblpaxaaiken}
+@talk Program verification using abductive reasoning | Işıl Dillig {Işıl Dillig Dblpifxdgii}
+@panel Charting your Path | Sara Achour {Sara Achour Dblpbfcxfief}; Shoaib Kamil {Shoaib Kamil Dblpfhxdfcd}; Jennifer B. Sartor {Jennifer B. Sartor Dblpfdxbih}; Zachary Tatlock {Zachary Tatlock Dblpcexciii}
+@talk Evaluating Evaluations | Milind Kulkarni {Milind Kulkarni Dblpehxbaad}
+@talk The Importance of Communication | Michael Carbin {Michael Carbin Dblpahxdbbj}

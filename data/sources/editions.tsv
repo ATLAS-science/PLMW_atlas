@@ -1,0 +1,13 @@
+# One row per edition of PLMW. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2016	0	pldi	June 14, 2016	Santa Barbara, CA, USA	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2	2017	0	pldi	June 18, 2017	Barcelona, Spain	https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+3	2018	0	pldi	June 19, 2018	Philadelphia, PA, USA	https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+4	2019	0	pldi	June 23, 2019	Phoenix, AZ, USA	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+5	2020	0	pldi	June 15-16, 2020	London, UK (held online)	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+6	2021	0	pldi	June 21-22, 2021	Montreal, Canada (held online)	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+7	2022	0	pldi	June 13-14, 2022	San Diego, CA, USA	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+8	2023	0	pldi	June 18, 2023	Orlando, FL, USA	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+9	2024	0	pldi	June 24-25, 2024	Copenhagen, Denmark	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+10	2025	0	pldi	June 17, 2025	Seoul, South Korea	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+11	2026	0	pldi	June 16, 2026	Boulder, CO, USA	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
