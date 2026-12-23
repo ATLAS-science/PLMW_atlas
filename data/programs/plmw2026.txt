@@ -1,0 +1,16 @@
+# PLMW 2026, held with PLDI 2026
+# source: https://pldi26.sigplan.org/home/PLMW-PLDI-2026 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Jingbo Wang [organizer]; Ziyang Li {Ziyang Li Dblpjaxbajdjyc} [organizer]; Đorđe Žikelić {Đorđe Žikelić Dblpbfaxijgi} [organizer]
+@session Programme | 
+@talk Roses are Blue, Violets are Red; With Future AI, is Research Dead? | Thomas Reps {Thomas Reps Dblprxtwreps}
+@talk Automata Theory: The Gift That Keeps Giving | Umang Mathur {Umang Mathur Dblpbdhxhidf}
+@talk You and Your PhD | Peter Müller {Peter Müller Dblpmxpmullerb}
+@talk SIGPLAN CARES | Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}
+@talk How to Read a PL Paper (while Also Doing Other Things Too) | Justin Hsu {Justin Hsu Dblpdfxbajge}
+@talk How to Give a Research Talk | Charles Yuan {Charles Yuan Dblpdadxbbac}
+@talk Correct Compilation for Asynchronous Dataflow Architectures | Milijana Surbatovich {Milijana Surbatovich Dblpbjixdddc}
+@talk Tales of Breaking and Fixing Software | Sasa Misailovic {Sasa Misailovic Dblpaaxehde}
+@panel Research Taste: From Core PL to New Frontiers | Peter Müller {Peter Müller Dblpmxpmullerb}; Adam Chlipala {Adam Chlipala Dblpfcxhjg}; Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg}; Gagandeep Singh; Jana Hofmann {Jana Hofmann Dblpcegxfgdb}

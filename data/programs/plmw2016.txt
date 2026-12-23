@@ -1,0 +1,20 @@
+# PLMW 2016, held with PLDI 2016
+# source: https://pldi16.sigplan.org/track/PLMW-PLDI-2016 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Mary W. Hall {Mary W. Hall Dblphxmarywhall} [organizer]; Ben Wiedermann {Ben Wiedermann Dblpeexbabj} [organizer]; Md E. Haque {Md E. Haque Dblpcgexciab} [organizer]; Jason Mars {Jason Mars Dblpeixghjg} [organizer]; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley} [organizer]
+@session Programme | 
+@keynote Love, Marriage, and Happiness | Matthias Felleisen {Matthias Felleisen Dblpfxmfelleisen}
+@talk Research is a Social Process | Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+@talk Fighting Software Inefficiency Through Automated Bug Detection | Shan Lu {Shan Lu Dblpdbxfjbgyb}
+@talk The Truth, the Whole Truth, and Nothing but the Truth: A Pragmatic Guide to Assessing Empirical Evaluations | Stephen M. Blackburn {Stephen M. Blackburn Dblpbxstephenmblackburn}
+@talk Approximate Computing: it's better than good, it's good enough! | Michael Carbin {Michael Carbin Dblpahxdbbj}
+@talk Professional Communication | Matthew Might {Matthew Might Dblpfhxcbci}
+@talk The Secrets | Jason Mars {Jason Mars Dblpeixghjg}
+@talk Getting People to Listen | Mary W. Hall {Mary W. Hall Dblphxmarywhall}
+@panel Career Paths | Mary W. Hall {Mary W. Hall Dblphxmarywhall}; John Davis {John Davis Dblphfxchfd}; Shan Shan Huang {Shan Shan Huang Dblpeaxdafg}; Milind Kulkarni {Milind Kulkarni Dblpehxbaad}
+@talk What's Next for Program Synthesis | Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+@talk Programming-language Runtime Systems in Datacenters | Lingjia Tang {Lingjia Tang Dblpdfxbege}
+@talk Programming with Estimates | James Bornholt {James Bornholt Dblpbecxdcai}
+@panel What I Wish I Knew When I Started Grad School | Ben Wiedermann {Ben Wiedermann Dblpeexbabj}; Sam Blackshear {Sam Blackshear Dblpigxiaai}; Alvin Cheung {Alvin Cheung Dblpbgxejbf}; Ravi Chugh {Ravi Chugh Dblpfexebie}; Cindy Rubio-González {Cindy Rubio-González Dblpgjxejf}; Jean Yang {Jean Yang Dblpcjxbjjayb}

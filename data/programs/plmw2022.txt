@@ -1,0 +1,15 @@
+# PLMW 2022, held with PLDI 2022
+# source: https://pldi22.sigplan.org/track/PLMW-PLDI-2022 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Deepak Garg {Deepak Garg Dblpefxghigyb} [organizer]; Limin Jia {Limin Jia Dblpijxbgbyb} [organizer]; Tamara Rezk {Tamara Rezk Dblpecxghaf} [organizer]; Deian Stefan {Deian Stefan Dblpjbxgbbi} [organizer]
+@session Programme | 
+@talk Verified Trustworthy Software Specification | Philippa Gardner {Philippa Gardner Dblpgxphilippagardner}
+@panel Surviving Grad School | Sunjay Cauligi {Sunjay Cauligi Dblpcaixhdaj}; Ethan Cecchetti {Ethan Cecchetti Dblpbhhxccef}; Niki Vazou {Niki Vazou Dblpafxbaecj}; Ningning Xie {Ningning Xie Dblpcbhxeheh}; Tamara Rezk {Tamara Rezk Dblpecxghaf}
+@talk Your Research and Everyone Else | Martin C. Rinard {Martin C. Rinard Dblprxmartincrinard}
+@talk How to Write a Technical Paper | Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+@talk A Research Mindset | Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+@talk Whose Life Are You Making Better | John Regehr {John Regehr Dblprxjohnregehr}
+@panel Post-graduate Career Paths | Michael Greenberg {Michael Greenberg Dblpagxedih}; Chris Hawblitzel {Chris Hawblitzel Dblpccxdafd}; Hila Peleg {Hila Peleg Dblpbdaxjjde}; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}; Deian Stefan {Deian Stefan Dblpjbxgbbi}
+@panel Hot Topics in PL | Michael Carbin {Michael Carbin Dblpahxdbbj}; Andrew C. Myers {Andrew C. Myers Dblpmxandrewcmyers}; Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij}; Limin Jia {Limin Jia Dblpijxbgbyb}; Nikhil Swamy {Nikhil Swamy Dblpbbxffgi}

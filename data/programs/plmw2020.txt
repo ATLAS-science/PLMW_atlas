@@ -1,0 +1,15 @@
+# PLMW 2020, held with PLDI 2020
+# source: https://pldi20.sigplan.org/home/PLMW-PLDI-2020 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Stephen Chong {Stephen Chong Dblpbdxchje} [organizer]; Milind Kulkarni {Milind Kulkarni Dblpehxbaad} [organizer]; Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij} [organizer]; Adrian Sampson {Adrian Sampson Dblpcfxebgb} [organizer]
+@session Programme | 
+@talk Neural Methods for Programming Language Processing | Eran Yahav {Eran Yahav Dblpfexfbdd}
+@talk Hacks to Compensate for Lack of Novelty in Programming Languages Research | Alastair F. Donaldson {Alastair F. Donaldson Dblpbbxfjdd}
+@talk How to design talks | Ranjit Jhala {Ranjit Jhala Dblpehxecee}
+@panel Charting your Path | Alexandra Silva {Alexandra Silva Dblpjcxbdhiyb}; Stephen N. Freund {Stephen N. Freund Dblpjdxcagf}; Madan Musuvathi {Madan Musuvathi Dblpjfxgfhi}; Loris D'Antoni {Loris D'Antoni Dblpifxhha}
+@talk Research: It Takes a Village | Michael Carbin {Michael Carbin Dblpahxdbbj}
+@talk Compositional Compiler Correctness | Amal Ahmed {Amal Ahmed Dblpaxamalahmed}
+@talk How to Have Real-World Impact: Five Easy Pieces | Emery D. Berger {Emery D. Berger Dblpjixeeih}
+@panel Surviving Grad School | Fredrik Kjolstad {Fredrik Kjolstad Dblpgaxjgfg}; Jean Yang {Jean Yang Dblpcjxbjjayb}; Chandrakana Nandi {Chandrakana Nandi Dblpbfhxicea}; Eva Darulova {Eva Darulova Dblphfxbadcc}

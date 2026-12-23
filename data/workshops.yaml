@@ -1,0 +1,25 @@
+# All PLMW workshops. host = the bigger conference it was held together with: pldi = PLDI (ACM SIGPLAN Conference on Programming Language Design and Implementation).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2016, dates: "June 14, 2016", place: "Santa Barbara, CA, USA", web: "https://pldi16.sigplan.org/track/PLMW-PLDI-2016", program: "plmw2016.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 2, year: 2017, dates: "June 18, 2017", place: "Barcelona, Spain", web: "https://pldi17.sigplan.org/track/PLMW-PLDI-2017", program: "plmw2017.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 3, year: 2018, dates: "June 19, 2018", place: "Philadelphia, PA, USA", web: "https://pldi18.sigplan.org/track/PLMW-PLDI-2018", program: "plmw2018.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 4, year: 2019, dates: "June 23, 2019", place: "Phoenix, AZ, USA", web: "https://pldi19.sigplan.org/home/PLMW-PLDI-2019", program: "plmw2019.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 5, year: 2020, dates: "June 15-16, 2020", place: "London, UK (held online)", web: "https://pldi20.sigplan.org/home/PLMW-PLDI-2020", program: "plmw2020.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 6, year: 2021, dates: "June 21-22, 2021", place: "Montreal, Canada (held online)", web: "https://pldi21.sigplan.org/home/PLMW-PLDI-2021", program: "plmw2021.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 7, year: 2022, dates: "June 13-14, 2022", place: "San Diego, CA, USA", web: "https://pldi22.sigplan.org/track/PLMW-PLDI-2022", program: "plmw2022.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 8, year: 2023, dates: "June 18, 2023", place: "Orlando, FL, USA", web: "https://pldi23.sigplan.org/home/PLMW-PLDI-2023", program: "plmw2023.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 9, year: 2024, dates: "June 24-25, 2024", place: "Copenhagen, Denmark", web: "https://pldi24.sigplan.org/track/PLMW-PLDI-2024", program: "plmw2024.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 10, year: 2025, dates: "June 17, 2025", place: "Seoul, South Korea", web: "https://pldi25.sigplan.org/home/PLMW-pldi-2025", program: "plmw2025.txt", checked: true, host: pldi}   # own number not known: PLMW
+- {n: 11, year: 2026, dates: "June 16, 2026", place: "Boulder, CO, USA", web: "https://pldi26.sigplan.org/home/PLMW-PLDI-2026", program: "plmw2026.txt", checked: true, host: pldi}   # own number not known: PLMW

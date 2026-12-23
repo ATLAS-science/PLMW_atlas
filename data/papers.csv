@@ -1,0 +1,131 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,plmw2016.txt
+1,2016,talk,Organizing committee,Mary W. Hall (organizer); Ben Wiedermann (organizer); Md E. Haque (organizer); Jason Mars (organizer); Kathryn S. McKinley (organizer),Organizers,,plmw2016.txt
+1,2016,session,Programme,,,,plmw2016.txt
+1,2016,keynote,"Love, Marriage, and Happiness",Matthias Felleisen,Programme,,plmw2016.txt
+1,2016,talk,Research is a Social Process,Kathryn S. McKinley,Programme,,plmw2016.txt
+1,2016,talk,Fighting Software Inefficiency Through Automated Bug Detection,Shan Lu,Programme,,plmw2016.txt
+1,2016,talk,"The Truth, the Whole Truth, and Nothing but the Truth: A Pragmatic Guide to Assessing Empirical Evaluations",Stephen M. Blackburn,Programme,,plmw2016.txt
+1,2016,talk,"Approximate Computing: it's better than good, it's good enough!",Michael Carbin,Programme,,plmw2016.txt
+1,2016,talk,Professional Communication,Matthew Might,Programme,,plmw2016.txt
+1,2016,talk,The Secrets,Jason Mars,Programme,,plmw2016.txt
+1,2016,talk,Getting People to Listen,Mary W. Hall,Programme,,plmw2016.txt
+1,2016,panel,Career Paths,Mary W. Hall; John Davis; Shan Shan Huang; Milind Kulkarni,Programme,,plmw2016.txt
+1,2016,talk,What's Next for Program Synthesis,Armando Solar-Lezama,Programme,,plmw2016.txt
+1,2016,talk,Programming-language Runtime Systems in Datacenters,Lingjia Tang,Programme,,plmw2016.txt
+1,2016,talk,Programming with Estimates,James Bornholt,Programme,,plmw2016.txt
+1,2016,panel,What I Wish I Knew When I Started Grad School,Ben Wiedermann; Sam Blackshear; Alvin Cheung; Ravi Chugh; Cindy Rubio-González; Jean Yang,Programme,,plmw2016.txt
+2,2017,session,Organizers,,,,plmw2017.txt
+2,2017,talk,Organizing committee,Michael Carbin (organizer); Stephen Chong (organizer); Işıl Dillig (organizer); Ben Wiedermann (organizer),Organizers,,plmw2017.txt
+2,2017,session,Programme,,,,plmw2017.txt
+2,2017,talk,"Hot, Classic, and Unrecognized Problems in Programming Languages",Kathryn S. McKinley,Programme,,plmw2017.txt
+2,2017,talk,What is research and how to do it? Thinking globally and acting locally.,Michael Hicks,Programme,,plmw2017.txt
+2,2017,talk,Program synthesis,Armando Solar-Lezama,Programme,,plmw2017.txt
+2,2017,talk,Preventing Information Flow by Construction,Jean Yang,Programme,,plmw2017.txt
+2,2017,talk,Giving good talks,Ben Wiedermann,Programme,,plmw2017.txt
+2,2017,talk,"Formal methods research: The what, the why and the how",Roopsha Samanta,Programme,,plmw2017.txt
+2,2017,panel,Career paths in Computer Science,Stephen N. Freund; Martin Huschenbett; Kathryn S. McKinley; Roopsha Samanta,Programme,,plmw2017.txt
+3,2018,session,Organizers,,,,plmw2018.txt
+3,2018,talk,Organizing committee,Michael Carbin (organizer); Milind Kulkarni (organizer); Michelle Mills Strout (organizer),Organizers,,plmw2018.txt
+3,2018,session,Programme,,,,plmw2018.txt
+3,2018,talk,What Programming Language Researchers Do and How to Become One,Kathryn S. McKinley,Programme,,plmw2018.txt
+3,2018,talk,Intermittent Computing Systems,Brandon Lucia,Programme,,plmw2018.txt
+3,2018,talk,Crossing the Divide: Becoming a (Programming Languages) Researcher,Alex Aiken,Programme,,plmw2018.txt
+3,2018,talk,Program verification using abductive reasoning,Işıl Dillig,Programme,,plmw2018.txt
+3,2018,panel,Charting your Path,Sara Achour; Shoaib Kamil; Jennifer B. Sartor; Zachary Tatlock,Programme,,plmw2018.txt
+3,2018,talk,Evaluating Evaluations,Milind Kulkarni,Programme,,plmw2018.txt
+3,2018,talk,The Importance of Communication,Michael Carbin,Programme,,plmw2018.txt
+4,2019,session,Organizers,,,,plmw2019.txt
+4,2019,talk,Organizing committee,Milind Kulkarni (organizer); Calvin Lin (organizer); Michelle Mills Strout (organizer),Organizers,,plmw2019.txt
+4,2019,session,Programme,,,,plmw2019.txt
+4,2019,talk,What I wish I knew my first few years of grad school,Jason Mars,Programme,,plmw2019.txt
+4,2019,talk,How to be a great researcher,Mary W. Hall,Programme,,plmw2019.txt
+4,2019,panel,Charting Your Path,Lisa Hsu; Adrian Sampson; Caroline Trippel; Benjamin G. Zorn; Emma Tosch,Programme,,plmw2019.txt
+4,2019,talk,Designing Languages for Designing Hardware,Adrian Sampson,Programme,,plmw2019.txt
+4,2019,talk,Func2vec: Path-Based Function Embedding,Cindy Rubio-González,Programme,,plmw2019.txt
+4,2019,talk,Hacks to Compensate for Lack of Novelty in Programming Languages Research,Alastair F. Donaldson,Programme,,plmw2019.txt
+4,2019,talk,"Career Options in Academia, Industry, and Government",Kathleen Fisher,Programme,,plmw2019.txt
+4,2019,talk,A week in the life of an MSR Researcher,Todd Mytkowicz,Programme,,plmw2019.txt
+5,2020,session,Organizers,,,,plmw2020.txt
+5,2020,talk,Organizing committee,Stephen Chong (organizer); Milind Kulkarni (organizer); Nadia Polikarpova (organizer); Adrian Sampson (organizer),Organizers,,plmw2020.txt
+5,2020,session,Programme,,,,plmw2020.txt
+5,2020,talk,Neural Methods for Programming Language Processing,Eran Yahav,Programme,,plmw2020.txt
+5,2020,talk,Hacks to Compensate for Lack of Novelty in Programming Languages Research,Alastair F. Donaldson,Programme,,plmw2020.txt
+5,2020,talk,How to design talks,Ranjit Jhala,Programme,,plmw2020.txt
+5,2020,panel,Charting your Path,Alexandra Silva; Stephen N. Freund; Madan Musuvathi; Loris D'Antoni,Programme,,plmw2020.txt
+5,2020,talk,Research: It Takes a Village,Michael Carbin,Programme,,plmw2020.txt
+5,2020,talk,Compositional Compiler Correctness,Amal Ahmed,Programme,,plmw2020.txt
+5,2020,talk,How to Have Real-World Impact: Five Easy Pieces,Emery D. Berger,Programme,,plmw2020.txt
+5,2020,panel,Surviving Grad School,Fredrik Kjolstad; Jean Yang; Chandrakana Nandi; Eva Darulova,Programme,,plmw2020.txt
+6,2021,session,Organizers,,,,plmw2021.txt
+6,2021,talk,Organizing committee,Stephen Chong (organizer); Hila Peleg (organizer); Nadia Polikarpova (organizer); Tamara Rezk (organizer),Organizers,,plmw2021.txt
+6,2021,session,Programme,,,,plmw2021.txt
+6,2021,talk,Grad School: A Survival Guide,Matthew Might,Programme,,plmw2021.txt
+6,2021,panel,Grad School,Zachary Tatlock; Sarah E. Chasins; Andreea Costea; Marco Patrignani,Programme,,plmw2021.txt
+6,2021,talk,"Reasoning Under Uncertainty in SMT Solving, Research, and Life",Lindsey Kuper,Programme,,plmw2021.txt
+6,2021,talk,An Overview of the Stoke Project,Alex Aiken,Programme,,plmw2021.txt
+6,2021,talk,How to give talks that people can follow,Derek Dreyer,Programme,,plmw2021.txt
+6,2021,panel,Advising and Research,Ranjit Jhala; Işıl Dillig; Matthias Felleisen; Frank Piessens; Stephanie Weirich,Programme,,plmw2021.txt
+6,2021,talk,Tips on Writing a Research Paper,Thomas Reps,Programme,,plmw2021.txt
+6,2021,panel,Career Paths,Jean Yang; Kathleen Fisher; Hannah Gommerstadt; Peter W. O'Hearn; Jennifer Paykin,Programme,,plmw2021.txt
+7,2022,session,Organizers,,,,plmw2022.txt
+7,2022,talk,Organizing committee,Deepak Garg (organizer); Limin Jia (organizer); Tamara Rezk (organizer); Deian Stefan (organizer),Organizers,,plmw2022.txt
+7,2022,session,Programme,,,,plmw2022.txt
+7,2022,talk,Verified Trustworthy Software Specification,Philippa Gardner,Programme,,plmw2022.txt
+7,2022,panel,Surviving Grad School,Sunjay Cauligi; Ethan Cecchetti; Niki Vazou; Ningning Xie; Tamara Rezk,Programme,,plmw2022.txt
+7,2022,talk,Your Research and Everyone Else,Martin C. Rinard,Programme,,plmw2022.txt
+7,2022,talk,How to Write a Technical Paper,Michael Hicks,Programme,,plmw2022.txt
+7,2022,talk,A Research Mindset,Kathryn S. McKinley,Programme,,plmw2022.txt
+7,2022,talk,Whose Life Are You Making Better,John Regehr,Programme,,plmw2022.txt
+7,2022,panel,Post-graduate Career Paths,Michael Greenberg; Chris Hawblitzel; Hila Peleg; Sukyoung Ryu; Deian Stefan,Programme,,plmw2022.txt
+7,2022,panel,Hot Topics in PL,Michael Carbin; Andrew C. Myers; Nadia Polikarpova; Limin Jia; Nikhil Swamy,Programme,,plmw2022.txt
+8,2023,session,Organizers,,,,plmw2023.txt
+8,2023,talk,Organizing committee,Bor-Yuh Evan Chang (organizer); Anitha Gollamudi (organizer); Marco Guarnieri (organizer); Limin Jia (organizer),Organizers,,plmw2023.txt
+8,2023,session,Programme,,,,plmw2023.txt
+8,2023,talk,How to conduct impactful research?,Emery D. Berger,Programme,,plmw2023.txt
+8,2023,panel,Career paths,Chris Casinghino; David Grove; Talia Ringer; Lucas Bang; Devin Coughlin,Programme,,plmw2023.txt
+8,2023,talk,From Bug Detection to Mitigation and Elimination: The Role of Tools and Language Design in Memory Safety,Devin Coughlin,Programme,,plmw2023.txt
+8,2023,talk,PL Meets ML - A Probabilistic Perspective,Steven Holtzen,Programme,,plmw2023.txt
+8,2023,talk,How to conduct cross-cutting research?,Alvin Cheung,Programme,,plmw2023.txt
+8,2023,talk,Big Ideas in Program Synthesis,Nadia Polikarpova,Programme,,plmw2023.txt
+8,2023,talk,"Compiler Verification: A Look Back, A Look Forward",Amal Ahmed,Programme,,plmw2023.txt
+8,2023,talk,Research area overview talk IV - Security,Danfeng Zhang,Programme,,plmw2023.txt
+8,2023,talk,How to Design Talks,Ranjit Jhala,Programme,,plmw2023.txt
+8,2023,panel,How to excel in graduate school,Fraser Brown; Ankush Desai; Jeffrey S. Foster; Milijana Surbatovich,Programme,,plmw2023.txt
+9,2024,session,Organizers,,,,plmw2024.txt
+9,2024,talk,Organizing committee,Anitha Gollamudi (organizer); Umang Mathur (organizer); Alexa VanHattum (organizer); Marco Vassena (organizer),Organizers,,plmw2024.txt
+9,2024,session,Programme,,,,plmw2024.txt
+9,2024,talk,"Thoughts on the interplay between corporate, government, and university R&D",Byron Cook,Programme,,plmw2024.txt
+9,2024,talk,Letting users do the undecidable: lessons from program synthesis,Hila Peleg,Programme,,plmw2024.txt
+9,2024,talk,A Tale of Shared Memory Concurrency in Programming Languages,Soham Chakraborty,Programme,,plmw2024.txt
+9,2024,talk,How to read a PL-security paper,Aslan Askarov,Programme,,plmw2024.txt
+9,2024,panel,PL and Beyond,Jens Palsberg; Saman Amarasinghe; Sukyoung Ryu; Martin C. Rinard; Nate Foster; Umang Mathur,Programme,,plmw2024.txt
+9,2024,talk,DrFix: Automated Data Race Fixing using Program Analysis and Generative AI,Farnaz Behrang,Programme,,plmw2024.txt
+9,2024,talk,A Tour of Program Optimization,Max Willsey,Programme,,plmw2024.txt
+9,2024,talk,Uncertainty and my scientific journey,Aws Albarghouthi,Programme,,plmw2024.txt
+9,2024,panel,Career Paths in PL,Alexa VanHattum; Işıl Dillig; Conrad Watt; Gilles Barthe; David Pichardie; Manu Sridharan; Anitha Gollamudi,Programme,,plmw2024.txt
+10,2025,session,Organizers,,,,plmw2025.txt
+10,2025,talk,Organizing committee,Umang Mathur (organizer); Jingbo Wang (organizer); Đorđe Žikelić (organizer),Organizers,,plmw2025.txt
+10,2025,session,Programme,,,,plmw2025.txt
+10,2025,talk,Research on Different Time Horizons (and an Example with Machine-Checked Proofs),Adam Chlipala,Programme,,plmw2025.txt
+10,2025,talk,Graduate School Revisited: An Assistant Professor's Perspective,Qirun Zhang,Programme,,plmw2025.txt
+10,2025,talk,From Formal Verification to Correctly Rounded Math Libraries,Santosh Nagarakatte,Programme,,plmw2025.txt
+10,2025,talk,Regularizing the Irregular,Milind Kulkarni,Programme,,plmw2025.txt
+10,2025,talk,Language Design Where Paradigms Meet,Yizhou Zhang,Programme,,plmw2025.txt
+10,2025,talk,Standardizing JavaScript: Call for PL researchers,Mikhail Barash; Yulia Startsev,Programme,,plmw2025.txt
+10,2025,talk,Usable PL: Human-Computer Interaction for PL Research,Sarah E. Chasins,Programme,,plmw2025.txt
+10,2025,talk,Nomads and Anvil makers,Rachit Nigam,Programme,,plmw2025.txt
+10,2025,panel,PL and beyond,Işıl Dillig; Andrew C. Myers; Ilya Sergey; Rachit Nigam; Pavel Panchekha; David Tarditi,Programme,,plmw2025.txt
+10,2025,talk,Programming Languages for Distributed and Concurrent Systems: an Area Overview,Mae Milano,Programme,,plmw2025.txt
+11,2026,session,Organizers,,,,plmw2026.txt
+11,2026,talk,Organizing committee,Jingbo Wang (organizer); Ziyang Li (organizer); Đorđe Žikelić (organizer),Organizers,,plmw2026.txt
+11,2026,session,Programme,,,,plmw2026.txt
+11,2026,talk,"Roses are Blue, Violets are Red; With Future AI, is Research Dead?",Thomas Reps,Programme,,plmw2026.txt
+11,2026,talk,Automata Theory: The Gift That Keeps Giving,Umang Mathur,Programme,,plmw2026.txt
+11,2026,talk,You and Your PhD,Peter Müller,Programme,,plmw2026.txt
+11,2026,talk,SIGPLAN CARES,Sukyoung Ryu,Programme,,plmw2026.txt
+11,2026,talk,How to Read a PL Paper (while Also Doing Other Things Too),Justin Hsu,Programme,,plmw2026.txt
+11,2026,talk,How to Give a Research Talk,Charles Yuan,Programme,,plmw2026.txt
+11,2026,talk,Correct Compilation for Asynchronous Dataflow Architectures,Milijana Surbatovich,Programme,,plmw2026.txt
+11,2026,talk,Tales of Breaking and Fixing Software,Sasa Misailovic,Programme,,plmw2026.txt
+11,2026,panel,Research Taste: From Core PL to New Frontiers,Peter Müller; Adam Chlipala; Fredrik Kjolstad; Gagandeep Singh; Jana Hofmann,Programme,,plmw2026.txt

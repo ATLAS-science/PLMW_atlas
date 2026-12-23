@@ -1,0 +1,132 @@
+# One row per programme item of PLMW. Read by tools/import_items.py.
+year	kind	title	people	source
+2016	session	Organizers		https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	Organizing committee	Mary W. Hall [organizer]#h/MaryWHall;Ben Wiedermann [organizer]#44/1019;Md E. Haque [organizer]#264/2801;Jason Mars [organizer]#48/6796;Kathryn S. McKinley [organizer]#m/KSMcKinley	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	session	Programme		https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	keynote	Love, Marriage, and Happiness	Matthias Felleisen#f/MFelleisen	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	Research is a Social Process	Kathryn S. McKinley#m/KSMcKinley	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	Fighting Software Inefficiency Through Automated Bug Detection	Shan Lu#31/5916-1	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	The Truth, the Whole Truth, and Nothing but the Truth: A Pragmatic Guide to Assessing Empirical Evaluations	Stephen M. Blackburn#b/StephenMBlackburn	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	Approximate Computing: it's better than good, it's good enough!	Michael Carbin#07/3119	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	Professional Communication	Matthew Might#57/2128	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	The Secrets	Jason Mars#48/6796	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	Getting People to Listen	Mary W. Hall#h/MaryWHall	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	panel	Career Paths	Mary W. Hall#h/MaryWHall;John Davis#75/2753;Shan Shan Huang#40/3056;Milind Kulkarni#47/1003	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	What's Next for Program Synthesis	Armando Solar-Lezama#95/6919	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	Programming-language Runtime Systems in Datacenters	Lingjia Tang#35/1464	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	talk	Programming with Estimates	James Bornholt#142/3208	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2016	panel	What I Wish I Knew When I Started Grad School	Ben Wiedermann#44/1019;Sam Blackshear#86/8008;Alvin Cheung#16/4915;Ravi Chugh#54/4184;Cindy Rubio-González#69/495;Jean Yang#29/1990-1	https://pldi16.sigplan.org/track/PLMW-PLDI-2016
+2017	session	Organizers		https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2017	talk	Organizing committee	Michael Carbin [organizer]#07/3119;Stephen Chong [organizer]#13/2794;Isil Dillig [organizer]#85/3688;Ben Wiedermann [organizer]#44/1019	https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2017	session	Programme		https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2017	talk	Hot, Classic, and Unrecognized Problems in Programming Languages	Kathryn S. McKinley#m/KSMcKinley	https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2017	talk	What is research and how to do it? Thinking globally and acting locally.	Michael Hicks#h/MichaelWHicks	https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2017	talk	Program synthesis	Armando Solar-Lezama#95/6919	https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2017	talk	Preventing Information Flow by Construction	Jean Yang#29/1990-1	https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2017	talk	Giving good talks	Ben Wiedermann#44/1019	https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2017	talk	Formal methods research: The what, the why and the how	Roopsha Samanta#78/7445	https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2017	panel	Career paths in Computer Science	Stephen N. Freund#93/2065;Martin Huschenbett#63/9687;Kathryn S. McKinley#m/KSMcKinley;Roopsha Samanta#78/7445	https://pldi17.sigplan.org/track/PLMW-PLDI-2017
+2018	session	Organizers		https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2018	talk	Organizing committee	Michael Carbin [organizer]#07/3119;Milind Kulkarni [organizer]#47/1003;Michelle Mills Strout [organizer]#06/29	https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2018	session	Programme		https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2018	talk	What Programming Language Researchers Do and How to Become One	Kathryn S. McKinley#m/KSMcKinley	https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2018	talk	Intermittent Computing Systems	Brandon Lucia#18/6801	https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2018	talk	Crossing the Divide: Becoming a (Programming Languages) Researcher	Alex Aiken#a/AAiken	https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2018	talk	Program verification using abductive reasoning	Işıl Dillig#85/3688	https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2018	panel	Charting your Path	Sara Achour#152/5845;Shoaib Kamil#57/3523;Jennifer B. Sartor#53/187;Zachary Tatlock#24/2888	https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2018	talk	Evaluating Evaluations	Milind Kulkarni#47/1003	https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2018	talk	The Importance of Communication	Michael Carbin#07/3119	https://pldi18.sigplan.org/track/PLMW-PLDI-2018
+2019	session	Organizers		https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	talk	Organizing committee	Milind Kulkarni [organizer]#47/1003;Calvin Lin [organizer]#65/1026;Michelle Mills Strout [organizer]#06/29	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	session	Programme		https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	talk	What I wish I knew my first few years of grad school	Jason Mars#48/6796	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	talk	How to be a great researcher	Mary Hall#h/MaryWHall	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	panel	Charting Your Path	Lisa Hsu#03/11278;Adrian Sampson#25/4161;Caroline Trippel#162/9999;Benjamin G. Zorn#z/BGZorn;Emma Tosch#20/9799	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	talk	Designing Languages for Designing Hardware	Adrian Sampson#25/4161	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	talk	Func2vec: Path-Based Function Embedding	Cindy Rubio-González#69/495	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	talk	Hacks to Compensate for Lack of Novelty in Programming Languages Research	Alastair F. Donaldson#11/5933	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	talk	Career Options in Academia, Industry, and Government	Kathleen Fisher#83/5986	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2019	talk	A week in the life of an MSR Researcher	Todd Mytkowicz#09/1276	https://pldi19.sigplan.org/home/PLMW-PLDI-2019
+2020	session	Organizers		https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	talk	Organizing committee	Stephen Chong [organizer]#13/2794;Milind Kulkarni [organizer]#47/1003;Nadia Polikarpova [organizer]#13/7489;Adrian Sampson [organizer]#25/4161	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	session	Programme		https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	talk	Neural Methods for Programming Language Processing	Eran Yahav#54/5133	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	talk	Hacks to Compensate for Lack of Novelty in Programming Languages Research	Alastair F. Donaldson#11/5933	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	talk	How to design talks	Ranjit Jhala#47/4244	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	panel	Charting your Path	Alexandra Silva#92/1378-1;Stephen N. Freund#93/2065;Madan Musuvathi#95/6578;Loris D'Antoni#85/770	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	talk	Research: It Takes a Village	Michael Carbin#07/3119	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	talk	Compositional Compiler Correctness	Amal Ahmed#a/AmalAhmed	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	talk	How to Have Real-World Impact: Five Easy Pieces	Emery D. Berger#98/4487	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2020	panel	Surviving Grad School	Fredrik Kjolstad#60/9656;Jean Yang#29/1990-1;Chandrakana Nandi#157/8240;Eva Darulova#75/10322	https://pldi20.sigplan.org/home/PLMW-PLDI-2020
+2021	session	Organizers		https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	talk	Organizing committee	Stephen Chong [organizer]#13/2794;Hila Peleg [organizer]#130/9934;Nadia Polikarpova [organizer]#13/7489;Tamara Rezk [organizer]#42/6705	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	session	Programme		https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	talk	Grad School: A Survival Guide	Matthew Might#57/2128	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	panel	Grad School	Zachary Tatlock#24/2888;Sarah E. Chasins#76/10322;Andreea Costea#139/2530;Marco Patrignani#41/9729	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	talk	Reasoning Under Uncertainty in SMT Solving, Research, and Life	Lindsey Kuper#139/2539	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	talk	An Overview of the Stoke Project	Alex Aiken#a/AAiken	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	talk	How to give talks that people can follow	Derek Dreyer#d/DerekDreyer	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	panel	Advising and Research	Ranjit Jhala#47/4244;Işıl Dillig#85/3688;Matthias Felleisen#f/MFelleisen;Frank Piessens#85/6647;Stephanie Weirich#w/StephanieWeirich	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	talk	Tips on Writing a Research Paper	Thomas Reps#r/TWReps	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2021	panel	Career Paths	Jean Yang#29/1990-1;Kathleen Fisher#83/5986;Hannah Gommerstadt#173/9442;Peter W. O'Hearn#o/PeterWOHearn;Jennifer Paykin#39/9376	https://pldi21.sigplan.org/home/PLMW-PLDI-2021
+2022	session	Organizers		https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	talk	Organizing committee	Deepak Garg [organizer]#45/6786-1;Limin Jia [organizer]#89/161-1;Tamara Rezk [organizer]#42/6705;Deian Stefan [organizer]#91/6118	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	session	Programme		https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	talk	Verified Trustworthy Software Specification	Philippa Gardner#g/PhilippaGardner	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	panel	Surviving Grad School	Sunjay Cauligi#208/7309;Ethan Cecchetti#177/2245;Niki Vazou#05/10429;Ningning Xie#217/4747;Tamara Rezk#42/6705	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	talk	Your Research and Everyone Else	Martin C. Rinard#r/MartinCRinard	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	talk	How to Write a Technical Paper	Michael Hicks#h/MichaelWHicks	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	talk	A Research Mindset	Kathryn S. McKinley#m/KSMcKinley	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	talk	Whose Life Are You Making Better	John Regehr#r/JohnRegehr	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	panel	Post-graduate Career Paths	Michael Greenberg#06/4387;Chris Hawblitzel#22/3053;Hila Peleg#130/9934;Sukyoung Ryu#03/2760;Deian Stefan#91/6118	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2022	panel	Hot Topics in PL	Michael Carbin#07/3119;Andrew C. Myers#m/AndrewCMyers;Nadia Polikarpova#13/7489;Limin Jia#89/161-1;Nikhil Swamy#11/5568	https://pldi22.sigplan.org/track/PLMW-PLDI-2022
+2023	session	Organizers		https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	talk	Organizing committee	Bor-Yuh Evan Chang [organizer]#68/6029;Anitha Gollamudi [organizer]#187/9761;Marco Guarnieri [organizer]#118/6449;Limin Jia [organizer]#89/161-1	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	session	Programme		https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	talk	How to conduct impactful research?	Emery D. Berger#98/4487	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	panel	Career paths	Chris Casinghino#91/7791;David Grove#65/2846;Talia Ringer#187/8968;Lucas Bang#130/1704;Devin Coughlin#19/7249	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	talk	From Bug Detection to Mitigation and Elimination: The Role of Tools and Language Design in Memory Safety	Devin Coughlin#19/7249	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	talk	PL Meets ML - A Probabilistic Perspective	Steven Holtzen#190/8502	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	talk	How to conduct cross-cutting research?	Alvin Cheung#16/4915	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	talk	Big Ideas in Program Synthesis	Nadia Polikarpova#13/7489	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	talk	Compiler Verification: A Look Back, A Look Forward	Amal Ahmed#a/AmalAhmed	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	talk	Research area overview talk IV - Security	Danfeng Zhang#23/3719	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	talk	How to Design Talks	Ranjit Jhala#47/4244	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2023	panel	How to excel in graduate school	Fraser Brown#177/8590;Ankush Desai#19/9862;Jeffrey S. Foster#18/2050;Milijana Surbatovich#198/3332	https://pldi23.sigplan.org/home/PLMW-PLDI-2023
+2024	session	Organizers		https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	talk	Organizing committee	Anitha Gollamudi [organizer]#187/9761;Umang Mathur [organizer]#137/7835;Alexa VanHattum [organizer]#267/2722;Marco Vassena [organizer]#185/6272	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	session	Programme		https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	talk	Thoughts on the interplay between corporate, government, and university R&D	Byron Cook#36/113	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	talk	Letting users do the undecidable: lessons from program synthesis	Hila Peleg#130/9934	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	talk	A Tale of Shared Memory Concurrency in Programming Languages	Soham Chakraborty#89/6242	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	talk	How to read a PL-security paper	Aslan Askarov#24/2197	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	panel	PL and Beyond	Jens Palsberg#p/JPalsberg;Saman Amarasinghe#410/1450;Sukyoung Ryu#03/2760;Martin C. Rinard#r/MartinCRinard;Nate Foster#15/3253;Umang Mathur#137/7835	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	talk	DrFix: Automated Data Race Fixing using Program Analysis and Generative AI	Farnaz Behrang#131/4842	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	talk	A Tour of Program Optimization	Max Willsey#194/2846	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	talk	Uncertainty and my scientific journey	Aws Albarghouthi#90/8295	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2024	panel	Career Paths in PL	Alexa VanHattum#267/2722;Işıl Dillig#85/3688;Conrad Watt#165/2801;Gilles Barthe#b/GBarthe;David Pichardie#37/6728;Manu Sridharan#83/2559;Anitha Gollamudi#187/9761	https://pldi24.sigplan.org/track/PLMW-PLDI-2024
+2025	session	Organizers		https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	Organizing committee	Umang Mathur [organizer]#137/7835;Jingbo Wang [organizer]#;Đorđe Žikelić [organizer]#150/8968	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	session	Programme		https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	Research on Different Time Horizons (and an Example with Machine-Checked Proofs)	Adam Chlipala#52/796	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	Graduate School Revisited: An Assistant Professor's Perspective	Qirun Zhang#18/8523	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	From Formal Verification to Correctly Rounded Math Libraries	Santosh Nagarakatte#57/1735	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	Regularizing the Irregular	Milind Kulkarni#47/1003	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	Language Design Where Paradigms Meet	Yizhou Zhang#120/2740-1	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	Standardizing JavaScript: Call for PL researchers	Mikhail Barash#66/11004;Yulia Startsev#359/2393	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	Usable PL: Human-Computer Interaction for PL Research	Sarah E. Chasins#76/10322	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	Nomads and Anvil makers	Rachit Nigam#200/5362	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	panel	PL and beyond	Işıl Dillig#85/3688;Andrew C. Myers#m/AndrewCMyers;Ilya Sergey#77/9770;Rachit Nigam#200/5362;Pavel Panchekha#132/1798;David Tarditi#91/6365	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2025	talk	Programming Languages for Distributed and Concurrent Systems: an Area Overview	Mae Milano#321/0647	https://pldi25.sigplan.org/home/PLMW-pldi-2025
+2026	session	Organizers		https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	talk	Organizing committee	Jingbo Wang [organizer]#;Ziyang Li [organizer]#90/10939-2;Đorđe Žikelić [organizer]#150/8968	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	session	Programme		https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	talk	Roses are Blue, Violets are Red; With Future AI, is Research Dead?	Thomas Reps#r/TWReps	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	talk	Automata Theory: The Gift That Keeps Giving	Umang Mathur#137/7835	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	talk	You and Your PhD	Peter Müller#m/PMuller1	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	talk	SIGPLAN CARES	Sukyoung Ryu#03/2760	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	talk	How to Read a PL Paper (while Also Doing Other Things Too)	Justin Hsu#35/10964	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	talk	How to Give a Research Talk	Charles Yuan#303/1102	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	talk	Correct Compilation for Asynchronous Dataflow Architectures	Milijana Surbatovich#198/3332	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	talk	Tales of Breaking and Fixing Software	Sasa Misailovic#00/4734	https://pldi26.sigplan.org/home/PLMW-PLDI-2026
+2026	panel	Research Taste: From Core PL to New Frontiers	Peter Müller#m/PMuller1;Adam Chlipala#52/796;Fredrik Kjolstad#60/9656;Gagandeep Singh#;Jana Hofmann#246/5631	https://pldi26.sigplan.org/home/PLMW-PLDI-2026

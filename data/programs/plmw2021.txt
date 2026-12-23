@@ -1,0 +1,15 @@
+# PLMW 2021, held with PLDI 2021
+# source: https://pldi21.sigplan.org/home/PLMW-PLDI-2021 (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Stephen Chong {Stephen Chong Dblpbdxchje} [organizer]; Hila Peleg {Hila Peleg Dblpbdaxjjde} [organizer]; Nadia Polikarpova {Nadia Polikarpova Dblpbdxheij} [organizer]; Tamara Rezk {Tamara Rezk Dblpecxghaf} [organizer]
+@session Programme | 
+@talk Grad School: A Survival Guide | Matthew Might {Matthew Might Dblpfhxcbci}
+@panel Grad School | Zachary Tatlock {Zachary Tatlock Dblpcexciii}; Sarah E. Chasins {Sarah E. Chasins Dblphgxbadcc}; Andreea Costea {Andreea Costea Dblpbdjxcfda}; Marco Patrignani {Marco Patrignani Dblpebxjhcj}
+@talk Reasoning Under Uncertainty in SMT Solving, Research, and Life | Lindsey Kuper {Lindsey Kuper Dblpbdjxcfdj}
+@talk An Overview of the Stoke Project | Alex Aiken {Alex Aiken Dblpaxaaiken}
+@talk How to give talks that people can follow | Derek Dreyer {Derek Dreyer Dblpdxderekdreyer}
+@panel Advising and Research | Ranjit Jhala {Ranjit Jhala Dblpehxecee}; Işıl Dillig {Işıl Dillig Dblpifxdgii}; Matthias Felleisen {Matthias Felleisen Dblpfxmfelleisen}; Frank Piessens {Frank Piessens Dblpifxggeh}; Stephanie Weirich {Stephanie Weirich Dblpwxstephanieweirich}
+@talk Tips on Writing a Research Paper | Thomas Reps {Thomas Reps Dblprxtwreps}
+@panel Career Paths | Jean Yang {Jean Yang Dblpcjxbjjayb}; Kathleen Fisher {Kathleen Fisher Dblpidxfjig}; Hannah Gommerstadt {Hannah Gommerstadt Dblpbhdxjeec}; Peter W. O'Hearn {Peter W. O'Hearn Dblpoxpeterwohearn}; Jennifer Paykin {Jennifer Paykin Dblpdjxjdhg}
